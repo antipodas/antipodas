@@ -14,7 +14,7 @@ These repos are end to end demos I built and run with customers. Company names a
 
 | Repo | What it shows |
 |---|---|
-| [genie-ontology-telco-demo](https://github.com/antipodas/genie-ontology-telco-demo) | Why text-to-SQL needs business context: Genie Ontology, certified metric views and a graph explorer app |
+| [genie-ontology-telco-demo](https://github.com/antipodas/genie-ontology-telco-demo) | Why text-to-SQL needs business context: Unity Ontology in Ontology Manager, certified metric views, Genie agents and MCP |
 | [genie-zeroops-telco-demo](https://github.com/antipodas/genie-zeroops-telco-demo) | A network incident walked from pipeline failure to root cause, with a KPI validation gate |
 | [skills-intelligence-platform](https://github.com/antipodas/skills-intelligence-platform) | CV parsing with AI Functions, skills taxonomy, gap analysis and explainable job matching |
 
